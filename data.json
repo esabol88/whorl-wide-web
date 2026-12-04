@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-04T06:32:25.761Z",
+  "generatedAt": "2026-12-04T15:30:22.745Z",
   "items": [
+    {
+      "id": "youtube-search-b382dfcb",
+      "title": "The Book of the Sun | V1: Shadow and Claw | C1: RESURRECTION AND DEATH | Wolfe Gene | Audiobook",
+      "source": "Darkdoc",
+      "type": "video",
+      "series": "new",
+      "date": "2026-12-04",
+      "url": "https://www.youtube.com/watch?v=lJ0IHnFzClE",
+      "desc": "Hi everyone, I am starting a new audiobook series for The book of the new sun by Gene Wolfe, started with first volume known as ...",
+      "tags": [],
+      "thumbnail": "https://i.ytimg.com/vi/lJ0IHnFzClE/hqdefault.jpg"
+    },
+    {
+      "id": "youtube-search-51f64cb3",
+      "title": "The Genius of Gene Wolfe&#39;s Unreliable Narrator | The Shadow of the Torturer",
+      "source": "Page Chewing",
+      "type": "video",
+      "series": "new",
+      "date": "2026-12-04",
+      "url": "https://www.youtube.com/watch?v=7dS38R3mKhI",
+      "desc": "What if the narrator who claims to remember everything is the person we should trust the least? In Gene Wolfe's The Shadow of ...",
+      "tags": [],
+      "thumbnail": "https://i.ytimg.com/vi/7dS38R3mKhI/hqdefault.jpg"
+    },
+    {
+      "id": "youtube-search-37b12e4b",
+      "title": "The Book of the Sun | V1: Shadow and Claw | C1: RESURRECTION AND DEATH | Wolfe Gene | Audiobook",
+      "source": "Darkdoc",
+      "type": "video",
+      "series": "general",
+      "date": "2026-12-04",
+      "url": "https://www.youtube.com/watch?v=CWx-ZB7TKgI",
+      "desc": "",
+      "tags": [],
+      "thumbnail": "https://i.ytimg.com/vi/CWx-ZB7TKgI/hqdefault.jpg"
+    },
     {
       "id": "alzabo-soup-c1be0af6",
       "title": "Chapter 11 - Gene Wolfe's Pirate Freedom",
