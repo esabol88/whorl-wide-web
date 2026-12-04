@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-03T05:51:08.395Z",
+  "generatedAt": "2026-12-04T06:32:25.761Z",
   "items": [
+    {
+      "id": "alzabo-soup-c1be0af6",
+      "title": "Chapter 11 - Gene Wolfe's Pirate Freedom",
+      "source": "Alzabo Soup",
+      "type": "podcast",
+      "series": "new",
+      "date": "2026-12-04",
+      "url": "https://www.alzabosoup.com/category/pirate-freedom/",
+      "desc": "Intro - Metz and Phil discuss MileHiCon and reading the first draft of The Shadow of the Torturer Content (7:57) - Discussion of Chapter 11 of Pirate Freedom, by Gene Wolfe Current Read-Along - Titus Alone, by Mervyn Pea",
+      "tags": [],
+      "thumbnail": "https://static.libsyn.com/p/assets/9/5/0/f/950f294a85280bd4/Rssfeedavatar.png"
+    },
     {
       "id": "youtube-search-ffcd2296",
       "title": "Severian || New Sun || Lictor",
@@ -62,30 +74,6 @@
       "desc": "Why is Gene Wolfe's The Book of the New Sun so difficult to read, and how much are we supposed to understand on our first ...",
       "tags": [],
       "thumbnail": "https://i.ytimg.com/vi/wxFLb3gjhNo/hqdefault.jpg"
-    },
-    {
-      "id": "alzabo-soup-c1be0af6",
-      "title": "Chapter 10 - Gene Wolfe's Pirate Freedom",
-      "source": "Alzabo Soup",
-      "type": "podcast",
-      "series": "general",
-      "date": "2026-11-27",
-      "url": "https://www.alzabosoup.com/category/pirate-freedom/",
-      "desc": "Intro - Phil tells Metz about a youtube video he actually liked. Content (6:07) - Discussion of Chapter 10 of Pirate Freedom, by Gene Wolfe Current Read-Along - Titus Alone, by Mervyn Peake Check out more at alzabosoup.c",
-      "tags": [],
-      "thumbnail": "https://static.libsyn.com/p/assets/9/5/0/f/950f294a85280bd4/Rssfeedavatar.png"
-    },
-    {
-      "id": "youtube-search-ccd07776",
-      "title": "📖 GENE WOLFE - La verdad entre las palabras",
-      "source": "Fronteras de Fantasia ",
-      "type": "video",
-      "series": "general",
-      "date": "2026-11-26",
-      "url": "https://www.youtube.com/watch?v=v6ln-unKZYY",
-      "desc": "Y si el narrador de una novela te estuviera engañando sin que te dieras cuenta? ¿Y si recordarlo absolutamente todo no fuera ...",
-      "tags": [],
-      "thumbnail": "https://i.ytimg.com/vi/v6ln-unKZYY/hqdefault.jpg"
     },
     {
       "id": "rereading-wolfe-0dab6cbe",
