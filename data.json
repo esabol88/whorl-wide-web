@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-07T10:42:08.618Z",
+  "generatedAt": "2026-12-08T00:09:24.655Z",
   "items": [
+    {
+      "id": "youtube-search-5ac60a9e",
+      "title": "Detective of Dreams Part 2",
+      "source": "The Unreliable Narrators",
+      "type": "video",
+      "series": "general",
+      "date": "2026-12-07",
+      "url": "https://www.youtube.com/watch?v=Ir-sHy3g_Rk",
+      "desc": "In which The Unreliable Narrators continue to discuss Gene Wolfe's The Detective of Dreams.",
+      "tags": [],
+      "thumbnail": "https://i.ytimg.com/vi/Ir-sHy3g_Rk/hqdefault.jpg"
+    },
     {
       "id": "youtube-search-25d1935e",
       "title": "DLC Bookclub - URTH OF THE NEW SUN by Gene Wolfe - Chapters 1-9",
@@ -86,18 +98,6 @@
       "desc": "My sister Rebecca, my brother Peter and I discuss Gene Wolfe's genre bending novel The Shadow of the Torturer, which is the ...",
       "tags": [],
       "thumbnail": "https://i.ytimg.com/vi/QDk5Fsa3mVQ/hqdefault.jpg"
-    },
-    {
-      "id": "youtube-search-76f1b171",
-      "title": "Interlibrary Loan Audiobook by Gene Wolfe",
-      "source": "Free Audiobook",
-      "type": "video",
-      "series": "general",
-      "date": "2026-11-30",
-      "url": "https://www.youtube.com/watch?v=4jner0xykCE",
-      "desc": "Listen to audiobook in full for free : https://amzn.to/4hopIfn Title: Interlibrary Loan Author: Gene Wolfe Narrator: Tim Gerard ...",
-      "tags": [],
-      "thumbnail": "https://i.ytimg.com/vi/4jner0xykCE/hqdefault.jpg"
     },
     {
       "id": "rereading-wolfe-0dab6cbe",
