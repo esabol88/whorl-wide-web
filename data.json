@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-11T04:00:37.589Z",
+  "generatedAt": "2026-12-11T20:32:14.651Z",
   "items": [
+    {
+      "id": "rereading-wolfe-305fad7b",
+      "title": "tbotns 3-14 \"The Widow's House\" (and 3-15 part 1)",
+      "source": "Rereading Wolfe",
+      "type": "video",
+      "series": "new",
+      "date": "2026-12-11",
+      "url": "https://www.youtube.com/watch?v=tFD8sJdjvrw",
+      "desc": "",
+      "tags": [],
+      "thumbnail": "https://i1.ytimg.com/vi/tFD8sJdjvrw/hqdefault.jpg"
+    },
+    {
+      "id": "youtube-search-ee2f5c7a",
+      "title": "DLC Bookclub - URTH OF THE NEW SUN by Gene Wolfe - Chapters 10-17",
+      "source": "Jeff Cannata",
+      "type": "video",
+      "series": "new",
+      "date": "2026-12-11",
+      "url": "https://www.youtube.com/watch?v=JELMbYLdnN4",
+      "desc": "Buy the book wth our affiliate link: https://amzn.to/3PwJXfC Lana and Jeff continue their read of the fifth novel in Gene Wolfe's ...",
+      "tags": [],
+      "thumbnail": "https://i.ytimg.com/vi/JELMbYLdnN4/hqdefault.jpg"
+    },
+    {
+      "id": "alzabo-soup-c1be0af6",
+      "title": "Chapters 12 and 13 - Gene Wolfe's Pirate Freedom",
+      "source": "Alzabo Soup",
+      "type": "podcast",
+      "series": "general",
+      "date": "2026-12-11",
+      "url": "https://www.alzabosoup.com/category/pirate-freedom/",
+      "desc": "Intro - Metz shows Phil the Moflin Content (6:44) - Discussion of Chapters 12 and 13 of Pirate Freedom, by Gene Wolfe Current Read-Along - Titus Alone, by Mervyn Peake Check out more at alzabosoup.com.",
+      "tags": [],
+      "thumbnail": "https://static.libsyn.com/p/assets/9/5/0/f/950f294a85280bd4/Rssfeedavatar.png"
+    },
     {
       "id": "youtube-search-58b1e113",
       "title": "Peace Audiobook by Gene Wolfe",
@@ -36,66 +72,6 @@
       "desc": "In which The Unreliable Narrators continue to discuss Gene Wolfe's The Detective of Dreams.",
       "tags": [],
       "thumbnail": "https://i.ytimg.com/vi/Ir-sHy3g_Rk/hqdefault.jpg"
-    },
-    {
-      "id": "youtube-search-25d1935e",
-      "title": "DLC Bookclub - URTH OF THE NEW SUN by Gene Wolfe - Chapters 1-9",
-      "source": "Jeff Cannata",
-      "type": "video",
-      "series": "new",
-      "date": "2026-12-04",
-      "url": "https://www.youtube.com/watch?v=NuxR3NxbEPQ",
-      "desc": "Buy the book wth our affiliate link: https://amzn.to/3PwJXfC Lana and Jeff kick off their read of the fifth novel in Gene Wolfe's Book ...",
-      "tags": [],
-      "thumbnail": "https://i.ytimg.com/vi/NuxR3NxbEPQ/hqdefault.jpg"
-    },
-    {
-      "id": "youtube-search-b382dfcb",
-      "title": "The Book of the Sun | V1: Shadow and Claw | C1: RESURRECTION AND DEATH | Wolfe Gene | Audiobook",
-      "source": "Darkdoc",
-      "type": "video",
-      "series": "new",
-      "date": "2026-12-04",
-      "url": "https://www.youtube.com/watch?v=lJ0IHnFzClE",
-      "desc": "Hi everyone, I am starting a new audiobook series for The book of the new sun by Gene Wolfe, started with first volume known as ...",
-      "tags": [],
-      "thumbnail": "https://i.ytimg.com/vi/lJ0IHnFzClE/hqdefault.jpg"
-    },
-    {
-      "id": "youtube-search-51f64cb3",
-      "title": "The Genius of Gene Wolfe&#39;s Unreliable Narrator | The Shadow of the Torturer",
-      "source": "Page Chewing",
-      "type": "video",
-      "series": "new",
-      "date": "2026-12-04",
-      "url": "https://www.youtube.com/watch?v=7dS38R3mKhI",
-      "desc": "What if the narrator who claims to remember everything is the person we should trust the least? In Gene Wolfe's The Shadow of ...",
-      "tags": [],
-      "thumbnail": "https://i.ytimg.com/vi/7dS38R3mKhI/hqdefault.jpg"
-    },
-    {
-      "id": "youtube-search-37b12e4b",
-      "title": "The Book of the Sun | V1: Shadow and Claw | C1: RESURRECTION AND DEATH | Wolfe Gene | Audiobook",
-      "source": "Darkdoc",
-      "type": "video",
-      "series": "general",
-      "date": "2026-12-04",
-      "url": "https://www.youtube.com/watch?v=CWx-ZB7TKgI",
-      "desc": "",
-      "tags": [],
-      "thumbnail": "https://i.ytimg.com/vi/CWx-ZB7TKgI/hqdefault.jpg"
-    },
-    {
-      "id": "alzabo-soup-c1be0af6",
-      "title": "Chapter 11 - Gene Wolfe's Pirate Freedom",
-      "source": "Alzabo Soup",
-      "type": "podcast",
-      "series": "new",
-      "date": "2026-12-04",
-      "url": "https://www.alzabosoup.com/category/pirate-freedom/",
-      "desc": "Intro - Metz and Phil discuss MileHiCon and reading the first draft of The Shadow of the Torturer Content (7:57) - Discussion of Chapter 11 of Pirate Freedom, by Gene Wolfe Current Read-Along - Titus Alone, by Mervyn Pea",
-      "tags": [],
-      "thumbnail": "https://static.libsyn.com/p/assets/9/5/0/f/950f294a85280bd4/Rssfeedavatar.png"
     },
     {
       "id": "rereading-wolfe-0dab6cbe",
@@ -246,18 +222,6 @@
       "artistUrl": "https://www.andreakalfas.com/",
       "postUrl": "https://andreakalfas.tumblr.com/post/25648964563/severian-and-the-undine-a-scene-from-book-of-the",
       "nsfw": false
-    },
-    {
-      "id": "rereading-wolfe-3de0f4be",
-      "title": "tbotns 3-7 Attractions",
-      "source": "Rereading Wolfe",
-      "type": "video",
-      "series": "new",
-      "date": "2025-09-09",
-      "url": "https://www.youtube.com/watch?v=z0NiLq0ymGM",
-      "desc": "",
-      "tags": [],
-      "thumbnail": "https://i3.ytimg.com/vi/z0NiLq0ymGM/hqdefault.jpg"
     },
     {
       "id": "undertowers-podcast-fecc6d63",
