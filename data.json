@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T20:32:14.651Z",
+  "generatedAt": "2026-12-12T10:50:57.760Z",
   "items": [
     {
       "id": "rereading-wolfe-305fad7b",
@@ -12,6 +12,18 @@
       "desc": "",
       "tags": [],
       "thumbnail": "https://i1.ytimg.com/vi/tFD8sJdjvrw/hqdefault.jpg"
+    },
+    {
+      "id": "youtube-search-82cf8d9e",
+      "title": "A Sci-Fi Legend Built the Pringles Machine #shorts",
+      "source": "Shelf Legends",
+      "type": "video",
+      "series": "general",
+      "date": "2026-12-11",
+      "url": "https://www.youtube.com/watch?v=EcQpzidQwyc",
+      "desc": "Before he became a Grand Master of science fiction, Gene Wolfe was a P&G project engineer (1956 to 1972) who helped develop ...",
+      "tags": [],
+      "thumbnail": "https://i.ytimg.com/vi/EcQpzidQwyc/hqdefault.jpg"
     },
     {
       "id": "youtube-search-ee2f5c7a",
