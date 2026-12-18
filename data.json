@@ -1,6 +1,75 @@
 {
-  "generatedAt": "2026-12-18T10:10:49.884Z",
+  "generatedAt": "2026-12-18T16:32:53.150Z",
   "items": [
+    {
+      "id": "youtube-search-bb62e53d",
+      "title": "In Green&#39;s Jungles (Book of the Short Sun, Book 2) - Gene Wolfe",
+      "source": "Nova Circuit Audiobook",
+      "type": "video",
+      "series": "short",
+      "date": "2026-12-18",
+      "url": "https://www.youtube.com/watch?v=kKsbW-Trn5s",
+      "desc": "Horn continues his quest across alien worlds, recalling his encounters in the jungle planet of Green.",
+      "tags": [
+        "Horn"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/kKsbW-Trn5s/hqdefault.jpg"
+    },
+    {
+      "id": "youtube-search-6c2227ca",
+      "title": "Caldé of the Long Sun (Book of the Long Sun, Book 3) - Gene Wolfe",
+      "source": "Nova Circuit Audiobook",
+      "type": "video",
+      "series": "long",
+      "date": "2026-12-18",
+      "url": "https://www.youtube.com/watch?v=uwyH8gatUa8",
+      "desc": "Patera Silk becomes embroiled in a bloody revolution aboard the massive generation starship The Whorl.",
+      "tags": [
+        "Silk"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/uwyH8gatUa8/hqdefault.jpg"
+    },
+    {
+      "id": "youtube-search-5fa6ebfb",
+      "title": "On Blue&#39;s Waters (Book of the Short Sun, Book 1) - Gene Wolfe",
+      "source": "Nova Circuit Audiobook",
+      "type": "video",
+      "series": "long",
+      "date": "2026-12-18",
+      "url": "https://www.youtube.com/watch?v=En2Lt-hwAog",
+      "desc": "Horn departs his home on the ocean world of Blue to search for the legendary leader Patera Silk.",
+      "tags": [
+        "Silk",
+        "Horn"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/En2Lt-hwAog/hqdefault.jpg"
+    },
+    {
+      "id": "youtube-search-103898d2",
+      "title": "Nightside the Long Sun (Book of the Long Sun, Book 1) - Gene Wolfe",
+      "source": "Nova Circuit Audiobook",
+      "type": "video",
+      "series": "long",
+      "date": "2026-12-18",
+      "url": "https://www.youtube.com/watch?v=CvnskcCWoDE",
+      "desc": "A humble priest on a generation ship embarks on a mission to save his parish, discovering strange cosmic truths.",
+      "tags": [],
+      "thumbnail": "https://i.ytimg.com/vi/CvnskcCWoDE/hqdefault.jpg"
+    },
+    {
+      "id": "youtube-search-d3f39be1",
+      "title": "Lake of the Long Sun (Book of the Long Sun, Book 2) - Gene Wolfe",
+      "source": "Nova Circuit Audiobook",
+      "type": "video",
+      "series": "long",
+      "date": "2026-12-18",
+      "url": "https://www.youtube.com/watch?v=EZ7FeiYI2Pw",
+      "desc": "Patera Silk navigates political intrigue and divine visions inside the colossal starship colony.",
+      "tags": [
+        "Silk"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/EZ7FeiYI2Pw/hqdefault.jpg"
+    },
     {
       "id": "alzabo-soup-c1be0af6",
       "title": "Chapter 14 - Gene Wolfe's Pirate Freedom",
@@ -72,18 +141,6 @@
       "desc": "Before he became a Grand Master of science fiction, Gene Wolfe was a P&G project engineer (1956 to 1972) who helped develop ...",
       "tags": [],
       "thumbnail": "https://i.ytimg.com/vi/EcQpzidQwyc/hqdefault.jpg"
-    },
-    {
-      "id": "youtube-search-ee2f5c7a",
-      "title": "DLC Bookclub - URTH OF THE NEW SUN by Gene Wolfe - Chapters 10-17",
-      "source": "Jeff Cannata",
-      "type": "video",
-      "series": "new",
-      "date": "2026-12-11",
-      "url": "https://www.youtube.com/watch?v=JELMbYLdnN4",
-      "desc": "Buy the book wth our affiliate link: https://amzn.to/3PwJXfC Lana and Jeff continue their read of the fifth novel in Gene Wolfe's ...",
-      "tags": [],
-      "thumbnail": "https://i.ytimg.com/vi/JELMbYLdnN4/hqdefault.jpg"
     },
     {
       "id": "rereading-wolfe-0dab6cbe",
