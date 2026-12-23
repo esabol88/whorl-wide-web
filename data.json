@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-23T14:30:37.207Z",
+  "generatedAt": "2026-12-23T20:18:15.416Z",
   "items": [
+    {
+      "id": "rereading-wolfe-f2a5169c",
+      "title": "tbotns 3-15 (part 2) \"He Is Ahead of You!\"",
+      "source": "Rereading Wolfe",
+      "type": "video",
+      "series": "new",
+      "date": "2026-12-23",
+      "url": "https://www.youtube.com/watch?v=PI4fjQ6fcGk",
+      "desc": "",
+      "tags": [],
+      "thumbnail": "https://i1.ytimg.com/vi/PI4fjQ6fcGk/hqdefault.jpg"
+    },
     {
       "id": "youtube-search-2ab77a7f",
       "title": "Citadel of the Autarch — Gene Wolfe",
@@ -262,18 +274,6 @@
       "url": "https://countercraft.substack.com/p/why-you-should-read-gene-wolfe-and",
       "desc": "Probably the best recent general introduction — Peace for literary readers, Fifth Head for established SF readers, plus the short fiction.",
       "tags": []
-    },
-    {
-      "id": "rereading-wolfe-13c61c86",
-      "title": "tbotns 3-11 and 12 Cyriaca's Wrap Up",
-      "source": "Rereading Wolfe",
-      "type": "video",
-      "series": "new",
-      "date": "2025-11-24",
-      "url": "https://www.youtube.com/watch?v=IHHedq0ruoQ",
-      "desc": "",
-      "tags": [],
-      "thumbnail": "https://i2.ytimg.com/vi/IHHedq0ruoQ/hqdefault.jpg"
     },
     {
       "id": "manual-andreakalfas-undine",
