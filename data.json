@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-25T15:19:56.354Z",
+  "generatedAt": "2026-12-25T20:59:54.701Z",
   "items": [
+    {
+      "id": "youtube-search-b597777f",
+      "title": "Exodus From The Long Sun by Gene Wolfe (book 4 of Book of the Long Sun)",
+      "source": "Christian's Fantasy and Scifi Chronicles",
+      "type": "video",
+      "series": "long",
+      "date": "2026-12-25",
+      "url": "https://www.youtube.com/watch?v=Br5782psYo4",
+      "desc": "",
+      "tags": [],
+      "thumbnail": "https://i.ytimg.com/vi/Br5782psYo4/hqdefault.jpg"
+    },
     {
       "id": "youtube-search-fe3ee00b",
       "title": "The Citadel of the Autarch Audiobook by Gene Wolfe",
@@ -98,18 +110,6 @@
       "desc": "When guilt, exile, and a dying world test a believer's conscience, how do mercy and vocation collide on the road to redemption?",
       "tags": [],
       "thumbnail": "https://i.ytimg.com/vi/-xn3-F5zhTc/hqdefault.jpg"
-    },
-    {
-      "id": "youtube-search-1666e031",
-      "title": "DLC Bookclub - URTH OF THE NEW SUN by Gene Wolfe - Chapters 18-26",
-      "source": "Jeff Cannata",
-      "type": "video",
-      "series": "new",
-      "date": "2026-12-18",
-      "url": "https://www.youtube.com/watch?v=FIkXG-jIScA",
-      "desc": "Buy the book wth our affiliate link: https://amzn.to/3PwJXfC Lana and Jeff continue their read of the fifth novel in Gene Wolfe's ...",
-      "tags": [],
-      "thumbnail": "https://i.ytimg.com/vi/FIkXG-jIScA/hqdefault.jpg"
     },
     {
       "id": "rereading-wolfe-305fad7b",
