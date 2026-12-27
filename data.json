@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-27T16:44:23.284Z",
+  "generatedAt": "2026-12-27T21:11:22.165Z",
   "items": [
+    {
+      "id": "youtube-search-f6fdf29c",
+      "title": "A Borrowed Man Audiobook by Gene Wolfe",
+      "source": "Free Audiobook",
+      "type": "video",
+      "series": "general",
+      "date": "2026-12-27",
+      "url": "https://www.youtube.com/watch?v=FlEZv8Pq-8U",
+      "desc": "Listen to this title for free on Audible https://https://link.amazon/A02PvcTbG Title: A Borrowed Man Series: #1 in A Borrowed Man ...",
+      "tags": [],
+      "thumbnail": "https://i.ytimg.com/vi/FlEZv8Pq-8U/hqdefault.jpg"
+    },
     {
       "id": "youtube-search-7903e139",
       "title": "The Land Across Audiobook by Gene Wolfe",
